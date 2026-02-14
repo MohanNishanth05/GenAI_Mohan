@@ -1,0 +1,59 @@
+Week-1: Assignments 
+1) From open router ai -https://openrouter.ai/models)
+Context window ,input token and output token
+Open ai -3 models
+Claude 3 models
+Qwen 3 models)
+2) Check for the Moderation models in groq (https://console.groq.com/)
+
+Output:
+1.	Open AI – 3  Models
+  •	OpenAI: GPT-5.2 Codex
+    o	Context window- 400 K
+    o	Output token 	-  128 k (max output token) -   $14/M output token
+    o	Input token	-  272 K (where 400K-128K = 272K) - $1.75/M input token
+  •	OpenAI: GPT -4.1 Mini
+    o	Context window- 1.05 M
+    o	Output token 	-  32.8 M  (max output token) -   $1.60/M output token
+    o	Input token	-  1.017 M  (where 1.05 M-32.8 M = 1.017 M ) - $0.40/M input token
+  •	Open AI: GPT -5 Nano
+    o	Context window- 400 K
+    o	Output token 	-  128 k (max output token) -   $0.40/M output token
+    o	Input token	-  272 K (where 400K-128K = 272K) - $0.05/M input token
+
+2.	Claude – 3 Models
+  •	Claude Sonnet 4.5
+    o	Context Window – 1 M
+    o	Output token 	-  64 k (max output token) -   $15-$22.50/M output token
+    o	Input token	-  936 K (where 1M-64K = 936K) - $3- $6/M input token
+  •	Claude Opus 4.6
+    o	Context Window – 1 M
+    o	Output token 	-  128 k (max output token) -   $25-$37.50/M output token
+    o	Input token	-  872 K (where 1M-128K = 872K) - $5- $10/M input token
+  •	Claude Haiku 4.5
+    o	Context Window – 200 K
+    o	Output token 	-  64 k (max output token) -   $5/M output token
+    o	Input token	-  136 K (where 200K-64K = 136K) - $1/M input token
+
+3.	Qwen AI – 3 Models
+  •	Qwen- Coder Next (for each provider token varies)
+    Chutes
+    o	Context Window – 262.1 K
+    o	Output token 	-  65.5 k (max output token) -   $0.30/M output token
+    o	Input token	-  196 K (where 262.1K- 65.5K = 196K) - $0.07/M input token
+    Parasail
+    o	Context Window – 262.1 K
+    o	Output token 	-  262.1 K (max output token) -   $0.80/M output token
+    o	Input token	- But that does NOT mean input = 0.  Input tokens + Output tokens ≤ 262.1K -  $0.15/M input token
+  •	Qwen3 235B S22B Instruct 2507 
+    Alibaba cloud Int
+    o	Context Window – 131.1 K
+    o	Output token 	-  32.8 k (max output token) -   $0.598/M output token
+    o	Input token	-  98.3 K (where 131.1K- 32.8K = 98.3K) - $0.1495/M input token
+  •	Qwen3 32B 
+    Alibaba cloud Int
+    o	Context Window – 131.1 K
+    o	Output token 	-  8.2 k (max output token) -   $0.104/M output token
+    o	Input token	-  122.9 K (where 131.1K- 8.2K = 122.9K) - $0.416/M input token
+
+
